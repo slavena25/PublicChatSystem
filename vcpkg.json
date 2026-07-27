@@ -1,0 +1,7 @@
+{
+  "dependencies": [
+    "asio",
+    "gtest",
+    "spdlog"
+  ]
+}
